@@ -275,39 +275,52 @@
         },
         "items": [
           {
-            "id": "w14",
-            "type": "image",
-            "src": "assets/samples/poster-4.svg",
+            "id": "jdjx975",
+            "type": "drive",
+            "driveId": "1hhAD_Sw9yt8YSYWVjW5OVQkjsshaaugm",
+            "orient": "v",
             "title": {
-              "en": "Social sample 1",
-              "ar": "سوشيال تجريبي 1"
+              "en": "",
+              "ar": ""
             }
           },
           {
-            "id": "w15",
-            "type": "image",
-            "src": "assets/samples/poster-9.svg",
+            "id": "6z5l0nl",
+            "type": "drive",
+            "driveId": "1U4nbCMydNmVdo0nEFbm_7E8ll-RGiqVk",
+            "orient": "v",
             "title": {
-              "en": "Social sample 2",
-              "ar": "سوشيال تجريبي 2"
+              "en": "",
+              "ar": ""
             }
           },
           {
-            "id": "w16",
-            "type": "image",
-            "src": "assets/samples/poster-2.svg",
+            "id": "ks68gg4",
+            "type": "drive",
+            "driveId": "1xa0UqJyu_WfsACVa1fr6hYXDet44-rrL",
+            "orient": "v",
             "title": {
-              "en": "Social sample 3",
-              "ar": "سوشيال تجريبي 3"
+              "en": "",
+              "ar": ""
             }
           },
           {
-            "id": "w17",
-            "type": "image",
-            "src": "assets/samples/poster-6.svg",
+            "id": "xda3trf",
+            "type": "drive",
+            "driveId": "1wqVy49d21dHgm2n3Tu1zr6rekmPMx9US",
+            "orient": "v",
             "title": {
-              "en": "Social sample 4",
-              "ar": "سوشيال تجريبي 4"
+              "en": "",
+              "ar": ""
+            }
+          },
+          {
+            "id": "amtymf6",
+            "type": "image",
+            "src": "/uploads/Artboard-5-mx11mjux.webp",
+            "title": {
+              "en": "",
+              "ar": ""
             }
           }
         ]
