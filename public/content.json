@@ -178,100 +178,10 @@
         ]
       },
       {
-        "id": "motion",
-        "name": {
-          "en": "Motion Graphics",
-          "ar": "موشن جرافيك"
-        },
-        "items": [
-          {
-            "id": "w6",
-            "type": "image",
-            "src": "assets/samples/poster-6.svg",
-            "title": {
-              "en": "Motion sample 1",
-              "ar": "موشن تجريبي 1"
-            }
-          },
-          {
-            "id": "w7",
-            "type": "image",
-            "src": "assets/samples/poster-7.svg",
-            "title": {
-              "en": "Motion sample 2",
-              "ar": "موشن تجريبي 2"
-            }
-          },
-          {
-            "id": "w8",
-            "type": "image",
-            "src": "assets/samples/poster-8.svg",
-            "title": {
-              "en": "Motion sample 3",
-              "ar": "موشن تجريبي 3"
-            }
-          },
-          {
-            "id": "w9",
-            "type": "image",
-            "src": "assets/samples/poster-9.svg",
-            "title": {
-              "en": "Motion sample 4",
-              "ar": "موشن تجريبي 4"
-            }
-          }
-        ]
-      },
-      {
-        "id": "design",
-        "name": {
-          "en": "Branding & Design",
-          "ar": "هوية وتصميم"
-        },
-        "items": [
-          {
-            "id": "w10",
-            "type": "image",
-            "src": "assets/samples/poster-10.svg",
-            "title": {
-              "en": "Design sample 1",
-              "ar": "تصميم تجريبي 1"
-            }
-          },
-          {
-            "id": "w11",
-            "type": "image",
-            "src": "assets/samples/poster-3.svg",
-            "title": {
-              "en": "Design sample 2",
-              "ar": "تصميم تجريبي 2"
-            }
-          },
-          {
-            "id": "w12",
-            "type": "image",
-            "src": "assets/samples/poster-7.svg",
-            "title": {
-              "en": "Design sample 3",
-              "ar": "تصميم تجريبي 3"
-            }
-          },
-          {
-            "id": "w13",
-            "type": "image",
-            "src": "assets/samples/poster-1.svg",
-            "title": {
-              "en": "Design sample 4",
-              "ar": "تصميم تجريبي 4"
-            }
-          }
-        ]
-      },
-      {
         "id": "social",
         "name": {
-          "en": "Social Media",
-          "ar": "سوشيال ميديا"
+          "en": "Social Media Design",
+          "ar": "تصميم سوشيال ميديا"
         },
         "items": [
           {
@@ -338,6 +248,51 @@
             "type": "drive",
             "driveId": "1QnGECC1LAtJRNpd94mJMT3T5HoPMPDXf",
             "orient": "v",
+            "title": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      {
+        "id": "mxdw1gh",
+        "name": {
+          "en": "advertisements",
+          "ar": "اعلانات"
+        },
+        "items": [
+          {
+            "id": "kll6mkp",
+            "type": "image",
+            "src": "/uploads/Gemini_Generated_Image_5ihtls5ihtls5iht-mx129s2i.webp",
+            "title": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          {
+            "id": "opl5xxt",
+            "type": "image",
+            "src": "/uploads/Gemini_Generated_Image_7lxvy27lxvy27lxv-mx12ic6s.webp",
+            "title": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          {
+            "id": "zejwxjp",
+            "type": "image",
+            "src": "/uploads/Gemini_Generated_Image_jp0pi6jp0pi6jp0p-mx12icca.webp",
+            "title": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          {
+            "id": "9e2gwl6",
+            "type": "image",
+            "src": "/uploads/Gemini_Generated_Image_fnzu2gfnzu2gfnzu-mx12k1y6.webp",
             "title": {
               "en": "",
               "ar": ""
