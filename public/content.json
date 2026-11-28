@@ -126,7 +126,64 @@
       "en": "One team, every format — from a 15-second reel to a full brand system.",
       "ar": "فريق واحد وكل الفورمات — من ريل 15 ثانية لحد هوية متكاملة."
     },
-    "items": []
+    "items": [
+      {
+        "id": "t4amrvj",
+        "icon": "star",
+        "src": "",
+        "video": "",
+        "title": {
+          "en": "Video Editor",
+          "ar": "فديو ايدتور"
+        },
+        "desc": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "id": "7xhyfut",
+        "icon": "star",
+        "src": "",
+        "video": "",
+        "title": {
+          "en": "Social Media Management",
+          "ar": "ادارة السوشيال ميديا"
+        },
+        "desc": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "id": "nl6efyk",
+        "icon": "star",
+        "src": "",
+        "video": "",
+        "title": {
+          "en": "Graphic Design",
+          "ar": "جرافيك ديزين"
+        },
+        "desc": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "id": "11qundp",
+        "icon": "star",
+        "src": "",
+        "video": "",
+        "title": {
+          "en": "filming",
+          "ar": "تصوير"
+        },
+        "desc": {
+          "en": "",
+          "ar": ""
+        }
+      }
+    ]
   },
   "works": {
     "title": {
