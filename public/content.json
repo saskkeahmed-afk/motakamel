@@ -252,48 +252,13 @@
         },
         "items": [
           {
-            "id": "w1",
-            "type": "image",
-            "src": "assets/samples/poster-1.svg",
+            "id": "vhsb0ls",
+            "type": "drive",
+            "driveId": "1JsyEUwl__vNlI9p1TzoMDOlG1gHJxeNP",
+            "orient": "v",
             "title": {
-              "en": "Reel sample 1",
-              "ar": "ريل تجريبي 1"
-            }
-          },
-          {
-            "id": "w2",
-            "type": "image",
-            "src": "assets/samples/poster-2.svg",
-            "title": {
-              "en": "Reel sample 2",
-              "ar": "ريل تجريبي 2"
-            }
-          },
-          {
-            "id": "w3",
-            "type": "image",
-            "src": "assets/samples/poster-3.svg",
-            "title": {
-              "en": "Reel sample 3",
-              "ar": "ريل تجريبي 3"
-            }
-          },
-          {
-            "id": "w4",
-            "type": "image",
-            "src": "assets/samples/poster-4.svg",
-            "title": {
-              "en": "Reel sample 4",
-              "ar": "ريل تجريبي 4"
-            }
-          },
-          {
-            "id": "w5",
-            "type": "image",
-            "src": "assets/samples/poster-5.svg",
-            "title": {
-              "en": "Reel sample 5",
-              "ar": "ريل تجريبي 5"
+              "en": "",
+              "ar": ""
             }
           }
         ]
