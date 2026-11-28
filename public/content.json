@@ -469,69 +469,6 @@
           "linkedin": "",
           "instagram": ""
         }
-      },
-      {
-        "id": "m2",
-        "name": {
-          "en": "Full Name",
-          "ar": "الاسم بالكامل"
-        },
-        "role": {
-          "en": "Lead Video Editor",
-          "ar": "رئيس قسم المونتاج"
-        },
-        "dept": "video",
-        "photo": "assets/samples/team-2.svg",
-        "bio": {
-          "en": "Turns raw footage into stories people finish watching.",
-          "ar": "بيحوّل اللقطات الخام لقصص الناس بتكمّلها لآخرها."
-        },
-        "links": {
-          "linkedin": "",
-          "instagram": ""
-        }
-      },
-      {
-        "id": "m3",
-        "name": {
-          "en": "Full Name",
-          "ar": "الاسم بالكامل"
-        },
-        "role": {
-          "en": "Motion Designer",
-          "ar": "مصمم موشن"
-        },
-        "dept": "design",
-        "photo": "assets/samples/team-3.svg",
-        "bio": {
-          "en": "Brings brands to life with motion.",
-          "ar": "بيدّي الحياة للبراندات بالحركة."
-        },
-        "links": {
-          "linkedin": "",
-          "instagram": ""
-        }
-      },
-      {
-        "id": "m4",
-        "name": {
-          "en": "Full Name",
-          "ar": "الاسم بالكامل"
-        },
-        "role": {
-          "en": "Social Media Manager",
-          "ar": "مدير السوشيال ميديا"
-        },
-        "dept": "marketing",
-        "photo": "assets/samples/team-4.svg",
-        "bio": {
-          "en": "Builds communities and growth strategies.",
-          "ar": "بيبني مجتمعات واستراتيجيات نمو."
-        },
-        "links": {
-          "linkedin": "",
-          "instagram": ""
-        }
       }
     ]
   },
@@ -544,46 +481,47 @@
       {
         "id": "t1",
         "name": {
-          "en": "Client name",
-          "ar": "اسم العميل"
+          "en": "Platinum media",
+          "ar": "Platinum media"
         },
         "role": {
-          "en": "Company · Role",
-          "ar": "الشركة · المنصب"
+          "en": "Media",
+          "ar": "Media"
         },
         "text": {
-          "en": "Write your client review here — replace this sample text from the admin panel.",
-          "ar": "تفحه فنيه "
-        }
+          "en": "Working with Motakamel Media was an exceptional experience—from the initial content planning all the way to design and publication. Everything was well-organized and professional.",
+          "ar": "التعامل مع متكامل ميديا كان تجربة مميزة، من أول التخطيط للمحتوى لحد التصميم والنشر. كل حاجة منظمة واحترافية."
+        },
+        "avatar": "/uploads/WhatsApp-Image-2026-11-11-at-17-54-49-3--mx11ttgc.webp"
       },
       {
         "id": "t2",
         "name": {
-          "en": "Client name",
-          "ar": "اسم العميل"
+          "en": "محمد أحمد",
+          "ar": "Mohamed Ahmed"
         },
         "role": {
-          "en": "Company · Role",
-          "ar": "الشركة · المنصب"
+          "en": "Business owner",
+          "ar": "صاحب مشروع تجاري"
         },
         "text": {
-          "en": "Write your client review here — replace this sample text from the admin panel.",
-          "ar": "اكتب هنا رأي العميل — استبدل النص التجريبي ده من لوحة التحكم."
+          "en": "What I liked most was the attention to the finest details and the understanding of the brand’s nature; the content now has a clear look and identity.",
+          "ar": "أكتر حاجة عجبتني هي الاهتمام بأدق التفاصيل وفهم طبيعة البراند، المحتوى بقى له شكل وهوية واضحة"
         }
       },
       {
         "id": "t3",
         "name": {
-          "en": "Client name",
-          "ar": "اسم العميل"
+          "en": "Elite Properties",
+          "ar": "Elite Properties"
         },
         "role": {
-          "en": "Company · Role",
-          "ar": "الشركة · المنصب"
+          "en": "real estate",
+          "ar": "real estate"
         },
         "text": {
-          "en": "Write your client review here — replace this sample text from the admin panel.",
-          "ar": "اكتب هنا رأي العميل — استبدل النص التجريبي ده من لوحة التحكم."
+          "en": "The designs and the way the content is presented really make a difference in the page's appearance; it’s clear that a lot of care has gone into delivering high-quality work.",
+          "ar": "التصميمات وطريقة عرض المحتوى فرقوا في شكل الصفحة، واضح إن فيه اهتمام بتقديم شغل بجودة عالية"
         }
       }
     ]
