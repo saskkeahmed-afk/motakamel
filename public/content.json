@@ -579,23 +579,41 @@
       {
         "id": "m1",
         "name": {
-          "en": "Full Name",
-          "ar": "الاسم بالكامل"
+          "en": "Assem Naji",
+          "ar": "Assem Naji"
         },
         "role": {
-          "en": "Creative Director",
-          "ar": "المدير الإبداعي"
+          "en": "the boss",
+          "ar": "المدير "
         },
         "dept": "management",
-        "photo": "assets/samples/team-1.svg",
+        "photo": "/uploads/Gemini_Generated_Image_htm96whtm96whtm9-mx1rzcki.webp",
         "bio": {
-          "en": "Leads the creative vision across every project.",
-          "ar": "بيقود الرؤية الإبداعية في كل مشروع."
+          "en": "",
+          "ar": ""
         },
         "links": {
           "linkedin": "",
           "instagram": ""
         }
+      },
+      {
+        "id": "oekphdv",
+        "name": {
+          "en": "Rami Hamdi",
+          "ar": "رامي حمدي"
+        },
+        "role": {
+          "en": "the boss",
+          "ar": "المدير"
+        },
+        "dept": "management",
+        "photo": "/uploads/Gemini_Generated_Image_8t4y3s8t4y3s8t4y-mx1s3ezo.webp",
+        "bio": {
+          "en": "",
+          "ar": ""
+        },
+        "links": {}
       }
     ]
   },
