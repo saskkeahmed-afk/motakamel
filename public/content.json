@@ -130,7 +130,7 @@
       {
         "id": "t4amrvj",
         "icon": "star",
-        "src": "",
+        "src": "/uploads/Gemini_Generated_Image_llv9brllv9brllv9-mx12rjtn.webp",
         "video": "",
         "title": {
           "en": "Video Editor",
@@ -144,7 +144,7 @@
       {
         "id": "7xhyfut",
         "icon": "star",
-        "src": "",
+        "src": "/uploads/Gemini_Generated_Image_8qvstr8qvstr8qvs-mx12rpad.webp",
         "video": "",
         "title": {
           "en": "Social Media Management",
@@ -158,7 +158,7 @@
       {
         "id": "nl6efyk",
         "icon": "star",
-        "src": "",
+        "src": "/uploads/Gemini_Generated_Image_l382yrl382yrl382-mx12rtcc.webp",
         "video": "",
         "title": {
           "en": "Graphic Design",
@@ -172,11 +172,25 @@
       {
         "id": "11qundp",
         "icon": "star",
-        "src": "",
+        "src": "/uploads/Gemini_Generated_Image_plknm2plknm2plkn-mx12tl9i.webp",
         "video": "",
         "title": {
           "en": "filming",
           "ar": "تصوير"
+        },
+        "desc": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "id": "i7d1e1b",
+        "icon": "star",
+        "src": "",
+        "video": "",
+        "title": {
+          "en": "Social media advertisements",
+          "ar": "اعلانات السوشيال ميديا"
         },
         "desc": {
           "en": "",
