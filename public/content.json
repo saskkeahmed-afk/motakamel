@@ -533,7 +533,7 @@
   "stats": {
     "items": [
       {
-        "value": 350,
+        "value": 0,
         "suffix": "+",
         "label": {
           "en": "Projects delivered",
